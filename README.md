@@ -1,6 +1,6 @@
 # Support repository for Founder Diet Study
 
-The repo is connected to raw and harmonizeddata archived in
+The repo is connected to raw and harmonized data archived in
 [ResearchDrive](https://it.wisc.edu/services/researchdrive/)
 at
 `adattie/General/founder_diet_study`.
