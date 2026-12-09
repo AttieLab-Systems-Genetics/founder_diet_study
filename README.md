@@ -31,6 +31,12 @@ using tools in repo
   * (See [RawData/source.csv](RawData/source.csv) for location of raw data.)
   * Save raw data to `RD/adattie/General/founder_diet_study/HarmonizedData`
 * deploy [FounderDietStudy/deployNew/app.R](https://github.com/AttieLab-Systems-Genetics/FounderDietStudy/blob/main/deployNew/app.R)
+  * Make sure most recent versions of these data are in the parent directory: `RD/adattie/General/founder_diet_study`
+  and use them to create local copies of RDS files in `FounderDietStudy/deployNew`.
+    * `traitData.rds`
+    * `traitSignal.rds`
+    * `traitStats.rds`
+    * `traitModule.rds`
   * Use [FounderDietStudy/deployNew/appSetup.R](https://github.com/AttieLab-Systems-Genetics/FounderDietStudy/blob/main/deployNew/appSetup.R) to get local copies.
   * Publish using `Posit Connect`.
   
