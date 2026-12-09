@@ -1,23 +1,23 @@
 # Support repository for Founder Diet Study
 
 See <https://connect.doit.wisc.edu/FounderDietStudy/> app (limited access) for interactive data tool. More information found in
-[byandell-sysgen/FounderDietStudy](https://github.com/byandell-sysgen/FounderDietStudy).
+[AttieLab-Systems-Genetics/FounderDietStudy](https://github.com/AttieLab-Systems-Genetics/FounderDietStudy).
 
 ## Interactive App
 
 - <https://connect.doit.wisc.edu/FounderDietStudy/>: interactive app on RStudio Connect
-- [app.R](https://github.com/byandell-sysgen/FounderDietStudy/blob/main/deployNew/app.R): code for app
-- [foundrDietStudy.R](https://github.com/byandell-sysgen/FounderDietStudy/blob/main/foundrDietStudy.R): support code for app
-- <https://github.com/byandell-sysgen/foundr>: support package for app
+- [app.R](https://github.com/AttieLab-Systems-Genetics/FounderDietStudy/blob/main/deployNew/app.R): code for app
+- [foundrDietStudy.R](https://github.com/AttieLab-Systems-Genetics/FounderDietStudy/blob/main/foundrDietStudy.R): support code for app
+- <https://github.com/AttieLab-Systems-Genetics/foundr>: support package for app
 
 ## Support Rmarkdown Document
 
 These may need some updating in future.
 
-- [FounderDietStudy_Data.Rmd](https://github.com/byandell-sysgen/FounderDietStudy/blob/main/FounderDietStudy_Data.Rmd): Harmonize raw data for further analysis.
-- [FounderDietStudy.Rmd](https://github.com/byandell-sysgen/FounderDietStudy/blob/main/FounderDietStudy.Rmd): initial study of founder diet study
-- [FounderDietStudy_cor.Rmd](https://github.com/byandell-sysgen/FounderDietStudy/blob/main/FounderDietStudy_cor.Rmd): correlation study across founders
-- [FounderDietExplore.Rmd](https://github.com/byandell-sysgen/FounderDietStudy/blob/main/FounderDietExplore.Rmd)
+- [FounderDietStudy_Data.Rmd](https://github.com/AttieLab-Systems-Genetics/FounderDietStudy/blob/main/FounderDietStudy_Data.Rmd): Harmonize raw data for further analysis.
+- [FounderDietStudy.Rmd](https://github.com/AttieLab-Systems-Genetics/FounderDietStudy/blob/main/FounderDietStudy.Rmd): initial study of founder diet study
+- [FounderDietStudy_cor.Rmd](https://github.com/AttieLab-Systems-Genetics/FounderDietStudy/blob/main/FounderDietStudy_cor.Rmd): correlation study across founders
+- [FounderDietExplore.Rmd](https://github.com/AttieLab-Systems-Genetics/FounderDietStudy/blob/main/FounderDietExplore.Rmd)
 
 ## Archived Data
 
