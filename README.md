@@ -1,11 +1,47 @@
 # Support repository for Founder Diet Study
 
+This repo describes data, raw and harmonized,
+for the FounderDietStudy app.
+Data are in the `adattie`​ partition of the
+[UW-Madison ResearchDrive (RD)](https://it.wisc.edu/services/researchdrive/).
+This information can be find in
+<https://github.com/AttieLab-Systems-Genetics/founder_diet_study>
+and cloned in the ResearchDrive folder.
+
+The code evolved over time from a simple script to a suite of packages hosted on GitHub.
+[foundrShiny](https://byandell-sysgen.github.io/foundrShiny/DEVELOPER.html)
+builds the app, which is deployed via
+[AttieLab-Systems-Genetics/FounderDietStudy](https://github.com/AttieLab-Systems-Genetics/FounderDietStudy)
+to the connect server.
+The data are harmonized via this repo using
+[foundrHarmony](https://byandell-sysgen.github.io/foundrHarmony/articles/devel_guide/).
+I have not tried to rebuild the data from scratch for quite some time.
+
+## How FounderDietStudy repo works
+
+The repo
+[AttieLab-Systems-Genetics/FounderDietStudy](https://github.com/AttieLab-Systems-Genetics/FounderDietStudy)
+has a couple steps.
+
+* harmonize data with
+[FounderDietStudy/DataHarmony.Rmd](https://github.com/AttieLab-Systems-Genetics/FounderDietStudy/blob/main/DataHarmony.Rmd)
+using tools in repo
+[foundrHarmony](https://github.com/AttieLab-Systems-Genetics/foundrHarmony)
+  * Read raw data from `RD/adattie/General/founder_diet_study/RawData`
+  * (See [RawData/source.csv](RawData/source.csv) for location of raw data.)
+  * Save raw data to `RD/adattie/General/founder_diet_study/HarmonizedData`
+* deploy [FounderDietStudy/deployNew/app.R](https://github.com/AttieLab-Systems-Genetics/FounderDietStudy/blob/main/deployNew/app.R)
+  * Use [FounderDietStudy/deployNew/appSetup.R](https://github.com/AttieLab-Systems-Genetics/FounderDietStudy/blob/main/deployNew/appSetup.R) to get local copies.
+  * Publish using `Posit Connect`.
+  
+## Data and Code Summary
+
 The repo is connected to raw and harmonized data archived in
 [ResearchDrive](https://it.wisc.edu/services/researchdrive/)
 at
 `adattie/General/founder_diet_study`.
 The interactive app
-<https://connect.doit.wisc.edu/FounderDietStudy/> app (limited access) is housed on the
+<https://connect.doit.wisc.edu/FounderDietStudy/> (limited access) is housed on the
 [UW-Madison Data Science Platform (Posit Connect)](https://it.wisc.edu/services/data-science-platform-posit-connect/).
 The code to harmonize data and deploy the app is found in
 [AttieLab-Systems-Genetics/FounderDietStudy](https://github.com/AttieLab-Systems-Genetics/FounderDietStudy).
@@ -86,4 +122,31 @@ Data are archived in [ResearchDrive](hhttps://it.wisc.edu/services/researchdrive
 * **Root RDS Files (`traitObject.rds`, `liverObject.rds`, `PhysMixObject.rds`)**
   * High-level composite multi-omics objects combining data, statistics, and signals for interactive visualization.
 
-Brian S. Yandell <brian.yandell@wisc.edu> 30 January 2023; revised 2 October 2026.
+## Symbolic Links
+
+The full copies of these documentation and metadata files are stored in the `GitHub` folder (there are no symbolic links inside `GitHub/`).
+Each file has a
+[symbolic link](https://www.computerhope.com/jargon/s/symblink.htm)
+outside `GitHub/` in the `founder_diet_study` folder (or subfolder),
+keeping the canonical copies version-controlled in `GitHub/` while making them easily accessible as mirrors in `founder_diet_study`, `RawData`, and `HarmonizedData`.
+The symbolic links were created in Linux/MacOS from `founder_diet_study` using the following commands:
+
+```bash
+ln -s GitHub/README.md README.md
+ln -s GitHub/DEVELOPER.md DEVELOPER.md
+
+cd RawData
+ln -s ../GitHub/RawData/README.md README.md
+ln -s ../GitHub/RawData/source.csv source.csv
+
+cd ../HarmonizedData
+ln -s ../GitHub/HarmonizedData/README.md README.md
+```
+
+* [README.md](README.md)
+* [DEVELOPER.md](DEVELOPER.md)
+* [RawData/README.md](RawData/README.md)
+* [RawData/source.csv](RawData/source.csv)
+* [HarmonizedData/README.md](HarmonizedData/README.md)
+
+Brian S. Yandell <brian.yandell@wisc.edu> 30 January 2023; revised 9 December 2026.
